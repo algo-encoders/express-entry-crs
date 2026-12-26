@@ -1,0 +1,15 @@
+{
+  "name": "express-entry-crs",
+  "version": "1.0.0",
+  "description": "Unofficial Canada Express Entry CRS score calculator under the rules in force since 3 November 2026, with IELTS, CELPIP, PTE, TEF and TCF to CLB conversion. No dependencies.",
+  "main": "index.js",
+  "files": ["index.js", "index.d.ts"],
+  "types": "index.d.ts",
+  "scripts": { "test": "node --test test/crs.test.js" },
+  "keywords": ["express-entry", "crs", "canada", "immigration", "clb", "ielts", "celpip", "calculator"],
+  "homepage": "https://crsgap.com",
+  "repository": { "type": "git", "url": "git+https://github.com/algo-encoders/express-entry-crs.git" },
+  "author": "Abdul Razzaq (https://crsgap.com)",
+  "license": "MIT",
+  "engines": { "node": ">=16" }
+}
